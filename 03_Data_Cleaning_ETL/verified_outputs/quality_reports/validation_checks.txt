@@ -1,0 +1,16 @@
+PHASE 1 ACCEPTANCE CHECKS
+PASS: all five analytical primary keys are non-null and unique.
+PASS: all PMO, Jira, Service Desk, and Timesheet project references match PMO.
+PASS: all non-missing Jira assignees and PMO project managers match HR.
+PASS: all non-missing Timesheet Task Ref values match Jira.
+PASS: no unmapped non-missing categories remain; unresolved/missing categories are Unknown and logged.
+PASS: project planned-end dates do not precede project start in the clean analytical field.
+PASS: Jira resolved dates do not precede issue creation in the clean analytical field.
+PASS: analytical timesheet Hours contains only values from 0 through 24.
+PASS: all negative ERP entries are retained with REVIEW_NEGATIVE_SIGN and excluded from analytical Hours; no automatic sign conversion/netting is performed.
+PASS: all ERP Hours values above 24 are retained with REVIEW_OVER_24 and excluded from daily analytical Hours.
+PASS: the timesheet review queue contains every negative and >24-hour row with source values and source-row traceability.
+PASS: analytical Service Desk Resolution Hours contains no negative values.
+PASS: 1,781 superseded Jira versions are preserved in a separate history file.
+REVIEW: 364 timesheet rows reference 311 employee IDs missing from the HR master; retained, not deleted.
+REVIEW: business decisions are listed in business_decisions_to_confirm.csv.

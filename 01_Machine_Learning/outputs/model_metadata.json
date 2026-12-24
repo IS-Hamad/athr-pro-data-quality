@@ -1,0 +1,140 @@
+{
+  "project": "ATHR PRO",
+  "model_type": "LogisticRegression(class_weight='balanced')",
+  "target": "Cancelled risk (1) vs Completed (0)",
+  "target_mapping": {
+    "Completed": 0,
+    "Cancelled": 1
+  },
+  "eligible_rows": 301,
+  "class_counts": {
+    "Completed": 284,
+    "Cancelled": 17
+  },
+  "excluded_status_rows": 19,
+  "excluded_status_policy": "In Progress and On Hold excluded from final-outcome classifier",
+  "feature_columns": [
+    "Planned Budget",
+    "Complexity (1-5)",
+    "Type",
+    "Methodology",
+    "Priority",
+    "Vendor Dependent"
+  ],
+  "excluded_features_and_reason": {
+    "Actual Cost (to date)": "Post-outcome / outcome leakage risk",
+    "Actual End": "Post-outcome / outcome leakage risk",
+    "Status": "Target variable",
+    "Project Code": "Identifier; not a predictive feature",
+    "Project Name": "Identifier/text proxy; excluded",
+    "PM Emp No": "Identifier/person proxy; excluded",
+    "Scope Change Requests": "Could accumulate after project start; timing not provided",
+    "Team Size": "Snapshot timing/meaning not sufficiently documented"
+  },
+  "decision_threshold": 0.5,
+  "risk_score_warning": "The class-weighted model score is not calibrated; do not interpret it as a true probability.",
+  "data_warning": "Source records are synthetic/simulated project data; external validity is not established.",
+  "evaluation": {
+    "model": "Logistic_Regression_Balanced",
+    "test_size_fraction": 0.25,
+    "random_state": 42,
+    "decision_threshold": 0.5,
+    "test_rows": 76,
+    "test_completed": 72,
+    "test_cancelled": 4,
+    "accuracy": 0.7763157894736842,
+    "balanced_accuracy": 0.6458333333333333,
+    "cancelled_precision": 0.11764705882352941,
+    "cancelled_recall": 0.5,
+    "cancelled_f1": 0.19047619047619047,
+    "cancelled_average_precision": 0.16565934065934065,
+    "roc_auc": 0.6805555555555556,
+    "confusion_matrix_labels": [
+      "Completed(0)",
+      "Cancelled(1)"
+    ],
+    "confusion_matrix_rows_actual_cols_predicted": [
+      [
+        57,
+        15
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "confusion_matrix_tn_fp_fn_tp": {
+      "true_completed": 57,
+      "false_cancelled_alert": 15,
+      "missed_cancelled": 2,
+      "detected_cancelled": 2
+    }
+  },
+  "cross_validation_scope": "training_split_only",
+  "cross_validation": [
+    {
+      "Model": "Logistic_Regression_Balanced",
+      "Folds": 15,
+      "average_precision_mean": 0.12551507502507758,
+      "average_precision_std": 0.06203214429595754,
+      "roc_auc_mean": 0.6233802816901409,
+      "roc_auc_std": 0.12525102814154024,
+      "balanced_accuracy_mean": 0.5637793427230047,
+      "balanced_accuracy_std": 0.11969366134665343,
+      "recall_cancelled_mean": 0.3566666666666667,
+      "recall_cancelled_std": 0.28085753039744615,
+      "precision_cancelled_mean": 0.07313216595253208,
+      "precision_cancelled_std": 0.04732041655512229,
+      "f1_cancelled_mean": 0.12053081458026044,
+      "f1_cancelled_std": 0.08070117816333451
+    },
+    {
+      "Model": "Random_Forest_Balanced",
+      "Folds": 15,
+      "average_precision_mean": 0.11609940008407692,
+      "average_precision_std": 0.0485409467337217,
+      "roc_auc_mean": 0.603541918175721,
+      "roc_auc_std": 0.11547858844118727,
+      "balanced_accuracy_mean": 0.4959490274983233,
+      "balanced_accuracy_std": 0.043805673647870455,
+      "recall_cancelled_mean": 0.03333333333333333,
+      "recall_cancelled_std": 0.0879664438186246,
+      "precision_cancelled_mean": 0.027777777777777776,
+      "precision_cancelled_std": 0.07497795090353646,
+      "f1_cancelled_mean": 0.030000000000000002,
+      "f1_cancelled_std": 0.07973169292786186
+    },
+    {
+      "Model": "Extra_Trees_Balanced",
+      "Folds": 15,
+      "average_precision_mean": 0.11542003770973902,
+      "average_precision_std": 0.04133307662189038,
+      "roc_auc_mean": 0.5916338028169014,
+      "roc_auc_std": 0.12508039029406917,
+      "balanced_accuracy_mean": 0.5372099262240108,
+      "balanced_accuracy_std": 0.09877601492587208,
+      "recall_cancelled_mean": 0.18000000000000002,
+      "recall_cancelled_std": 0.19892568605242653,
+      "precision_cancelled_mean": 0.08111832611832612,
+      "precision_cancelled_std": 0.08803625168119943,
+      "f1_cancelled_mean": 0.11106782106782107,
+      "f1_cancelled_std": 0.12069958053816938
+    },
+    {
+      "Model": "Dummy_Baseline",
+      "Folds": 15,
+      "average_precision_mean": 0.05777777777777778,
+      "average_precision_std": 0.006506000486323552,
+      "roc_auc_mean": 0.5,
+      "roc_auc_std": 0.0,
+      "balanced_accuracy_mean": 0.5,
+      "balanced_accuracy_std": 0.0,
+      "recall_cancelled_mean": 0.0,
+      "recall_cancelled_std": 0.0,
+      "precision_cancelled_mean": 0.0,
+      "precision_cancelled_std": 0.0,
+      "f1_cancelled_mean": 0.0,
+      "f1_cancelled_std": 0.0
+    }
+  ]
+}

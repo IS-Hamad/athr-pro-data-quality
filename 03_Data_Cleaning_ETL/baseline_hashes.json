@@ -1,0 +1,30 @@
+{
+  "source": "Reference cleaned CSVs from Stage 2 and original Stage 1 audited reports",
+  "artifact_sha256": {
+    "cleaned_data/erp_timesheets_CLEANED.csv": "70d813c83ac91ac94982298b7192745720d7865ec7697de249a8b51eefa4f4c5",
+    "cleaned_data/hr_employees_CLEANED.csv": "104c7a3dc7735bef2dcb1ea249a4b0fa2efad82ea34fc9036ecc7e181a5e054d",
+    "cleaned_data/jira_tasks_CLEANED.csv": "818243dfbb8680f88e27a8861b168a51876ff61999e9063f3b984b72743f5bc3",
+    "cleaned_data/pmo_projects_CLEANED.csv": "fbc43fe1bb9cd6cb39dff2f90ecd0a9b02589e02928dcbe099a325292d7f67e4",
+    "cleaned_data/servicedesk_incidents_CLEANED.csv": "f1872e6eb52ca2888dd426670330a5f090364d7cc6a8d19fc9e04adecb457594",
+    "quality_reports/business_decisions_to_confirm.csv": "c97df412d8a330f09e71bb41db716c97c295414fd2f8556d3b5dcb6d21f1effc",
+    "quality_reports/data_quality_exceptions.csv": "d67eaf2adc97c9f7564d1c3000b8d9f6641a32b6338d17db22da9b8c5b475034",
+    "quality_reports/data_quality_summary.csv": "1c03e57f2ffb2daea823b937e110faef816c9fd71be2c0aece1a8780e0fe1269",
+    "quality_reports/duplicate_resolution_log.csv": "2239462a2fe364175a49a218404dae61bb976245d3ec7ff80bc6f3adffaf7402",
+    "quality_reports/field_quality_profile.csv": "2e3e5224cbfc53ca04f4836744e254780da434a500089344ba4e237be79f9d1f",
+    "quality_reports/hours_over24_analysis.md": "b3f26e09375879f469c38561862356a9b9345558ac7ddf4e76e23d354513bc65",
+    "quality_reports/hours_over24_analysis_detail.csv": "eff58f7dcade03fafc180e8608f791ecba160bec609b231fa7d0fa3068455886",
+    "quality_reports/hours_over24_analysis_summary.csv": "d23e000ab9074a0b0a11008d8fcc5002ae6c0f44ac3d41da0786d7e84921ede6",
+    "quality_reports/hours_over24_candidate_pairs.csv": "8b54ba1996d81f571b5e0a959717b2651ee7b5b7b1c7c3f4b5d0cf78c04d1b3a",
+    "quality_reports/mapping_audit.csv": "684c0a6860b990c9f74f8895d9cffb9ddb1ecc4cc560b072b5ae33994b7cb1fb",
+    "quality_reports/negative_hours_analysis.md": "f970263fef7afaaba1cad267f60329ea136d76d65f60b82c2ca22e8948e75961",
+    "quality_reports/negative_hours_analysis_detail.csv": "f75d8de8325a8da34727786a61e7880bb063e15c5dcd1b2f89ed894cdad84687",
+    "quality_reports/negative_hours_analysis_summary.csv": "8b632194bad294e94c9b9bec1322059d7770eaaadde9b79b49a920531a3d9ef5",
+    "quality_reports/negative_hours_by_activity.csv": "b440e92c3cc4ab41c14690a3b801c5eba6928fbde13c5a2b637347bfde89d3f5",
+    "quality_reports/negative_hours_candidate_pairs.csv": "36b09356463e30336afdbaf0ef947fdaa66b23c9b8548cadce11d7458ec96cff",
+    "quality_reports/negative_hours_monthly_profile.csv": "c6bc20ae2913f35508e6d9585e8b00120953750de76553024daccba0a8a9085b",
+    "quality_reports/referential_integrity.csv": "45250ad4aadca1b658d0c6ca592eed52a0466f3eb837682892f53aba89e32273",
+    "quality_reports/timesheet_hours_review.csv": "d1bc644ae071e7b92df1f0d0257d79249a897f97810038dc3dcbdb38831424ea",
+    "quality_reports/validation_checks.txt": "4a8c42c6b2d1b6f5f16f541ff598314398bf1b8464b5a9a58cd0f30793f937fb",
+    "history/jira_issue_version_history.csv": "b185baa4de8d9adc48dceabb359f9a3435c4aa11c101e520293cad3884c8740d"
+  }
+}

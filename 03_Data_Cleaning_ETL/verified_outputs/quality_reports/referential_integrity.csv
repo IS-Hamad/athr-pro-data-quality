@@ -1,0 +1,8 @@
+﻿Dataset,Foreign Key,References,Non-missing Values,Missing Values,Matched Values,Unmatched Rows,Distinct Unmatched Values
+pmo_projects,PM Emp No,HR Employees,320,0,320,0,0
+jira_tasks,Project Key,PMO Projects,119994,0,119994,0,0
+jira_tasks,Assignee ID,HR Employees,116353,3641,116353,0,0
+erp_timesheets,Employee,HR Employees,142587,0,142223,364,311
+erp_timesheets,Project,PMO Projects,142587,0,142587,0,0
+erp_timesheets,Task Ref,Jira Tasks,131150,11437,131150,0,0
+servicedesk_incidents,Project,PMO Projects,30007,0,30007,0,0

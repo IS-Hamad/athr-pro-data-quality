@@ -1,0 +1,82 @@
+﻿table,column_name,sqlite_type,nullable,primary_key,source_column,source_csv,notes
+employee_references,employee_id,TEXT,no,yes,derived,HR and ERP,"Reference IDs, including unmatched ERP IDs"
+employee_references,in_hr,INTEGER,no,no,derived,HR and ERP,1 = in HR master; 0 = unresolved identifier
+employee_references,source_note,TEXT,no,no,derived,HR and ERP,Not an imputed employee profile
+hr_employees,employee_id,TEXT,no,yes,Emp No,hr_employees_CLEANED.csv,
+hr_employees,full_name,TEXT,yes,no,Full Name,hr_employees_CLEANED.csv,
+hr_employees,department,TEXT,yes,no,Department,hr_employees_CLEANED.csv,
+hr_employees,job_title,TEXT,yes,no,Job Title,hr_employees_CLEANED.csv,
+hr_employees,grade,TEXT,yes,no,Grade,hr_employees_CLEANED.csv,
+hr_employees,hourly_rate_sar,REAL,yes,no,Hourly Rate (SAR),hr_employees_CLEANED.csv,
+hr_employees,hire_date,TEXT (ISO-8601 date),yes,no,Hire Date,hr_employees_CLEANED.csv,
+hr_employees,work_email,TEXT,yes,no,Work Email,hr_employees_CLEANED.csv,
+hr_employees,quality_flags,TEXT,yes,no,Quality Flags,hr_employees_CLEANED.csv,
+pmo_projects,project_id,TEXT,no,yes,Project Code,pmo_projects_CLEANED.csv,
+pmo_projects,project_name,TEXT,yes,no,Project Name,pmo_projects_CLEANED.csv,
+pmo_projects,project_type,TEXT,yes,no,Type,pmo_projects_CLEANED.csv,
+pmo_projects,methodology,TEXT,yes,no,Methodology,pmo_projects_CLEANED.csv,
+pmo_projects,priority,TEXT,yes,no,Priority,pmo_projects_CLEANED.csv,
+pmo_projects,status,TEXT,yes,no,Status,pmo_projects_CLEANED.csv,
+pmo_projects,pm_employee_id,TEXT,yes,no,PM Emp No,pmo_projects_CLEANED.csv,
+pmo_projects,start_date,TEXT (ISO-8601 date),yes,no,Start,pmo_projects_CLEANED.csv,
+pmo_projects,planned_end_date,TEXT (ISO-8601 date),yes,no,Planned End,pmo_projects_CLEANED.csv,
+pmo_projects,actual_end_date,TEXT (ISO-8601 date),yes,no,Actual End,pmo_projects_CLEANED.csv,
+pmo_projects,planned_budget_sar,REAL,yes,no,Planned Budget,pmo_projects_CLEANED.csv,
+pmo_projects,actual_cost_to_date_sar,REAL,yes,no,Actual Cost (to date),pmo_projects_CLEANED.csv,
+pmo_projects,complexity_1_to_5,REAL,yes,no,Complexity (1-5),pmo_projects_CLEANED.csv,
+pmo_projects,vendor_dependent,TEXT,yes,no,Vendor Dependent,pmo_projects_CLEANED.csv,
+pmo_projects,team_size,INTEGER,yes,no,Team Size,pmo_projects_CLEANED.csv,
+pmo_projects,scope_change_requests,INTEGER,yes,no,Scope Change Requests,pmo_projects_CLEANED.csv,
+pmo_projects,planned_end_source_value,TEXT,yes,no,Planned End Source Value,pmo_projects_CLEANED.csv,Original source text retained
+pmo_projects,quality_flags,TEXT,yes,no,Quality Flags,pmo_projects_CLEANED.csv,
+jira_tasks,task_id,TEXT,no,yes,Issue Key,jira_tasks_CLEANED.csv,
+jira_tasks,project_id,TEXT,yes,no,Project Key,jira_tasks_CLEANED.csv,
+jira_tasks,issue_type,TEXT,yes,no,Issue Type,jira_tasks_CLEANED.csv,
+jira_tasks,priority,TEXT,yes,no,Priority,jira_tasks_CLEANED.csv,
+jira_tasks,status,TEXT,yes,no,Status,jira_tasks_CLEANED.csv,
+jira_tasks,assignee_employee_id,TEXT,yes,no,Assignee ID,jira_tasks_CLEANED.csv,
+jira_tasks,created_date,TEXT (ISO-8601 date),yes,no,Created,jira_tasks_CLEANED.csv,
+jira_tasks,due_date,TEXT (ISO-8601 date),yes,no,Due Date,jira_tasks_CLEANED.csv,
+jira_tasks,resolved_date,TEXT (ISO-8601 date),yes,no,Resolved,jira_tasks_CLEANED.csv,
+jira_tasks,story_points,REAL,yes,no,Story Points,jira_tasks_CLEANED.csv,
+jira_tasks,original_estimate_hours,REAL,yes,no,Original Estimate (h),jira_tasks_CLEANED.csv,
+jira_tasks,updated_date,TEXT (ISO-8601 date),yes,no,Updated,jira_tasks_CLEANED.csv,
+jira_tasks,resolved_source_value,TEXT,yes,no,Resolved Source Value,jira_tasks_CLEANED.csv,Original source text retained
+jira_tasks,source_version_count,INTEGER,yes,no,Source Version Count,jira_tasks_CLEANED.csv,
+jira_tasks,quality_flags,TEXT,yes,no,Quality Flags,jira_tasks_CLEANED.csv,
+erp_timesheets,entry_id,TEXT,no,yes,Entry ID,erp_timesheets_CLEANED.csv,
+erp_timesheets,employee_id,TEXT,yes,no,Employee,erp_timesheets_CLEANED.csv,
+erp_timesheets,project_id,TEXT,yes,no,Project,erp_timesheets_CLEANED.csv,
+erp_timesheets,task_id,TEXT,yes,no,Task Ref,erp_timesheets_CLEANED.csv,
+erp_timesheets,work_date,TEXT (ISO-8601 date),yes,no,Date,erp_timesheets_CLEANED.csv,
+erp_timesheets,hours_approved_for_analysis,REAL,yes,no,Hours,erp_timesheets_CLEANED.csv,Analytical hours only; NULL on flagged entries
+erp_timesheets,activity_type,TEXT,yes,no,Activity Type,erp_timesheets_CLEANED.csv,
+erp_timesheets,hours_source_value,TEXT,yes,no,Hours Source Value,erp_timesheets_CLEANED.csv,Original source text retained
+erp_timesheets,hours_parsed_review_only,REAL,yes,no,Hours Parsed (Review Only),erp_timesheets_CLEANED.csv,Review-only; not suitable for daily totals
+erp_timesheets,hours_review_status,TEXT,yes,no,Hours Review Status,erp_timesheets_CLEANED.csv,
+erp_timesheets,quality_flags,TEXT,yes,no,Quality Flags,erp_timesheets_CLEANED.csv,
+servicedesk_incidents,ticket_id,TEXT,no,yes,Ticket,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,project_id,TEXT,yes,no,Project,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,severity,TEXT,yes,no,Severity,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,category,TEXT,yes,no,Category,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,opened_date,TEXT (ISO-8601 date),yes,no,Opened,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,resolved_date,TEXT (ISO-8601 date),yes,no,Resolved,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,resolution_hours,REAL,yes,no,Resolution Hours,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,resolution_hours_source_value,TEXT,yes,no,Resolution Hours Source Value,servicedesk_incidents_CLEANED.csv,Original source text retained
+servicedesk_incidents,resolution_hours_parsed,REAL,yes,no,Resolution Hours Parsed,servicedesk_incidents_CLEANED.csv,
+servicedesk_incidents,quality_flags,TEXT,yes,no,Quality Flags,servicedesk_incidents_CLEANED.csv,
+data_quality_exceptions,exception_no,INTEGER,no,yes,exception_no,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,dataset,TEXT,yes,no,dataset,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,source_row,TEXT,yes,no,source_row,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,record_key,TEXT,yes,no,record_key,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,column_name,TEXT,yes,no,column_name,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,source_value,TEXT,yes,no,source_value,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,issue_code,TEXT,yes,no,issue_code,data_quality_exceptions.csv,Auditable upstream quality issue
+data_quality_exceptions,recommended_review,TEXT,yes,no,recommended_review,data_quality_exceptions.csv,Auditable upstream quality issue
+business_decisions_to_confirm,decision_no,INTEGER,no,yes,decision_no,business_decisions_to_confirm.csv,Requires owner decision
+business_decisions_to_confirm,priority,INTEGER,yes,no,priority,business_decisions_to_confirm.csv,Requires owner decision
+business_decisions_to_confirm,dataset,TEXT,yes,no,dataset,business_decisions_to_confirm.csv,Requires owner decision
+business_decisions_to_confirm,issue,TEXT,yes,no,issue,business_decisions_to_confirm.csv,Requires owner decision
+business_decisions_to_confirm,affected_count,INTEGER,yes,no,affected_count,business_decisions_to_confirm.csv,Requires owner decision
+business_decisions_to_confirm,current_treatment,TEXT,yes,no,current_treatment,business_decisions_to_confirm.csv,Requires owner decision
+business_decisions_to_confirm,decision_needed,TEXT,yes,no,decision_needed,business_decisions_to_confirm.csv,Requires owner decision

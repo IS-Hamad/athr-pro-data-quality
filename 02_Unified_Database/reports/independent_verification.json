@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "failed_tests": [],
+  "tested_source_files": 7,
+  "reference_employee_ids_unmatched": 311,
+  "source_tables_rows": {
+    "hr_employees": 520,
+    "pmo_projects": 320,
+    "jira_tasks": 119994,
+    "erp_timesheets": 142587,
+    "servicedesk_incidents": 30007
+  },
+  "total_source_rows": 293428
+}

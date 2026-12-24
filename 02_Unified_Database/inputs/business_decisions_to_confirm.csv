@@ -1,0 +1,11 @@
+﻿Priority,Dataset,Issue,Count,Current Treatment,Decision Needed
+1,erp_timesheets,Negative hours,750,"Held out of analytical Hours; original and parsed review-only values retained. Analysis found 74 exact opposite-hours candidates with a nonblank Task Ref on the same employee/project/task/activity, but no source reversal reference. The match rate does not exceed the positive-positive adjacent-pair baseline.",Use negative_hours_analysis.md and candidate-pair report with ERP owner; confirm transaction type and original entry reference before netting.
+2,erp_timesheets,Hours above 24,252,"Held out of analytical Hours. All 252 values divided by 10 fall on the 0.25-hour grid; 30 have exact normal-row counterparts on employee/project/task/activity, but this remains a hypothesis.",Confirm the ERP export unit/decimal convention before applying /10; see hours_over24_analysis.md.
+3,erp_timesheets,Employee ID not in HR master,364,Rows retained and flagged; 311 distinct unmatched IDs.,Confirm whether these are contractor/external worker IDs and provide an authoritative worker master if available.
+4,jira_tasks,Unknown priority,2357,Kept as Unknown; no default priority assigned.,Populate from Jira or approve an explicit Unknown bucket in reporting.
+5,jira_tasks,Resolved before Created,457,Resolved set blank; original source value retained.,Correct the source timestamps or confirm an approved reconciliation rule.
+6,servicedesk_incidents,Missing/placeholder category,445,Kept as Unknown; no forced classification.,Confirm whether the source owner can backfill categories.
+7,pmo_projects,Planned End before Start,3,Planned End set blank; original source value retained.,Confirm the three project schedules with PMO.
+8,pmo_projects,Missing numeric attributes,28,Missing values are not imputed.,Backfill from PMO records where possible; do not replace with zero or median without business approval.
+9,hr_employees,Missing work email / hourly rate,104,Missing values remain blank.,Confirm whether the missing contact/pay fields can be sourced from HR.
+10,servicedesk_incidents,AI Failure category,2,Kept separate from API Failure to avoid semantic misclassification.,Confirm whether AI Service Failure should remain a separate service category.

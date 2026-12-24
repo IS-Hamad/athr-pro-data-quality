@@ -1,0 +1,8 @@
+Tested runtime versions
+Python: 3.13.5
+pandas: 2.2.3
+NumPy: 2.3.5
+scikit-learn: 1.8.0
+joblib: 1.5.3
+
+For the most reliable loading of the saved .joblib model, install the exact package versions in the root requirements.txt.

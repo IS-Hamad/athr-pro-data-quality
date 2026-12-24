@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-11-02T22:50:23.683676+00:00",
+  "reference": "Stage 2 approved clean files + original quality reports (SHA256)",
+  "source_rows_expected": 293428,
+  "details": {
+    "hr_employees": {
+      "rows": 520,
+      "columns": 9,
+      "missing_primary_keys": 0,
+      "duplicate_primary_keys": 0
+    },
+    "pmo_projects": {
+      "rows": 320,
+      "columns": 18,
+      "missing_primary_keys": 0,
+      "duplicate_primary_keys": 0
+    },
+    "jira_tasks": {
+      "rows": 119994,
+      "columns": 15,
+      "missing_primary_keys": 0,
+      "duplicate_primary_keys": 0
+    },
+    "erp_timesheets": {
+      "rows": 142587,
+      "columns": 11,
+      "missing_primary_keys": 0,
+      "duplicate_primary_keys": 0
+    },
+    "servicedesk_incidents": {
+      "rows": 30007,
+      "columns": 10,
+      "missing_primary_keys": 0,
+      "duplicate_primary_keys": 0
+    },
+    "unmatched_workers": {
+      "rows": 364,
+      "distinct_ids": 311
+    },
+    "timesheet_hours": {
+      "negative": 750,
+      "above_24": 252,
+      "valid_analytical_range": true,
+      "out_of_range_held_out": true
+    },
+    "jira_history_rows": 1781,
+    "exceptions_rows": 13831
+  },
+  "errors": [],
+  "checked_baseline_hashes": true,
+  "baseline_artifacts_checked": 25
+}

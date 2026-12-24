@@ -1,0 +1,10 @@
+test_gate_blocks_dropped_counts (test_stage4.Stage4Tests.test_gate_blocks_dropped_counts) ... ok
+test_production_flags_refused (test_stage4.Stage4Tests.test_production_flags_refused) ... ok
+test_read_only_and_queue (test_stage4.Stage4Tests.test_read_only_and_queue) ... ok
+test_run_no_db_change (test_stage4.Stage4Tests.test_run_no_db_change) ... ok
+test_source_hash_mismatch_blocks (test_stage4.Stage4Tests.test_source_hash_mismatch_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.139s
+
+OK

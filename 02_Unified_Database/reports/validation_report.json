@@ -1,0 +1,34 @@
+{
+  "sqlite_integrity_check": "ok",
+  "foreign_key_violations": [],
+  "source_counts": {
+    "hr_employees": 520,
+    "pmo_projects": 320,
+    "jira_tasks": 119994,
+    "erp_timesheets": 142587,
+    "servicedesk_incidents": 30007
+  },
+  "quality_exceptions": 13831,
+  "unmatched_employee_ids": 311,
+  "unmatched_timesheet_rows": 364,
+  "timesheet_rows_pending_hours_review": 1002,
+  "timesheet_rows_missing_task_ref": 11437,
+  "timesheet_task_project_mismatches": 0,
+  "project_summary_rows": 320,
+  "snapshot_as_of_date": "2026-11-02",
+  "planned_budget_sar": 799706000.0,
+  "actual_cost_sar": 923299000.0,
+  "approved_hours_total": 1440615.5,
+  "fk_enforcement": 1,
+  "source_sha256": {
+    "hr_employees": "104c7a3dc7735bef2dcb1ea249a4b0fa2efad82ea34fc9036ecc7e181a5e054d",
+    "pmo_projects": "fbc43fe1bb9cd6cb39dff2f90ecd0a9b02589e02928dcbe099a325292d7f67e4",
+    "jira_tasks": "818243dfbb8680f88e27a8861b168a51876ff61999e9063f3b984b72743f5bc3",
+    "erp_timesheets": "70d813c83ac91ac94982298b7192745720d7865ec7697de249a8b51eefa4f4c5",
+    "servicedesk_incidents": "f1872e6eb52ca2888dd426670330a5f090364d7cc6a8d19fc9e04adecb457594",
+    "data_quality_exceptions": "d67eaf2adc97c9f7564d1c3000b8d9f6641a32b6338d17db22da9b8c5b475034",
+    "business_decisions_to_confirm": "c97df412d8a330f09e71bb41db716c97c295414fd2f8556d3b5dcb6d21f1effc"
+  },
+  "database_bytes": 68218880,
+  "database_sha256": "e20b9b0b4bfd85a2d9696162336164946e9420079da44e3ec4da3689a5b2c18d"
+}

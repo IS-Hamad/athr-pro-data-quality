@@ -1,0 +1,6 @@
+﻿Dataset,Raw Rows,Cleaned Rows,Rows Removed / Consolidated,Exact Duplicate Rows Removed,Duplicate Key Groups Resolved,Conflicting Duplicate Groups Quarantined,Rows With Quality Flags,Quality Flag Count,Exception Records
+hr_employees,536,520,16,16,0,0,102,104,120
+pmo_projects,333,320,13,3,10,0,31,31,44
+jira_tasks,124211,119994,4217,2436,1781,0,2805,3271,7561
+erp_timesheets,146152,142587,3565,3565,0,0,1366,1366,4962
+servicedesk_incidents,30607,30007,600,600,0,0,539,539,1144

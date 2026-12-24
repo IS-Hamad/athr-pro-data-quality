@@ -1,0 +1,36 @@
+{
+  "model": "Logistic_Regression_Balanced",
+  "test_size_fraction": 0.25,
+  "random_state": 42,
+  "decision_threshold": 0.5,
+  "test_rows": 76,
+  "test_completed": 72,
+  "test_cancelled": 4,
+  "accuracy": 0.7763157894736842,
+  "balanced_accuracy": 0.6458333333333333,
+  "cancelled_precision": 0.11764705882352941,
+  "cancelled_recall": 0.5,
+  "cancelled_f1": 0.19047619047619047,
+  "cancelled_average_precision": 0.16565934065934065,
+  "roc_auc": 0.6805555555555556,
+  "confusion_matrix_labels": [
+    "Completed(0)",
+    "Cancelled(1)"
+  ],
+  "confusion_matrix_rows_actual_cols_predicted": [
+    [
+      57,
+      15
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "confusion_matrix_tn_fp_fn_tp": {
+    "true_completed": 57,
+    "false_cancelled_alert": 15,
+    "missed_cancelled": 2,
+    "detected_cancelled": 2
+  }
+}

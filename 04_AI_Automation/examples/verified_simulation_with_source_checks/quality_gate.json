@@ -1,0 +1,39 @@
+{
+  "generated_utc": "2026-11-02T23:04:19.040777+00:00",
+  "status": "PASS",
+  "db_sha256_unchanged": true,
+  "db_sha256": "e20b9b0b4bfd85a2d9696162336164946e9420079da44e3ec4da3689a5b2c18d",
+  "no_external_actions": true,
+  "alerts_sent": 0,
+  "tableau_refresh_executed": false,
+  "model_inference_executed": false,
+  "review_queue_rows": 199,
+  "review_reason_counts": {
+    "BUDGET_OVERRUN_REVIEW": 180,
+    "OVERDUE_TASKS_REVIEW": 19,
+    "OPEN_INCIDENTS_REVIEW": 0
+  },
+  "gate": {
+    "status": "PASS",
+    "sqlite_integrity": "ok",
+    "foreign_key_violations": 0,
+    "counts": {
+      "hr_employees": 520,
+      "pmo_projects": 320,
+      "jira_tasks": 119994,
+      "erp_timesheets": 142587,
+      "servicedesk_incidents": 30007
+    },
+    "total_operational_rows": 293428,
+    "baseline_counts_match": true,
+    "baseline_counts_are_snapshot_only": true,
+    "quality_exceptions_unresolved": 13831,
+    "unmatched_employee_ids": 311,
+    "jira_data_as_of": "2026-11-02",
+    "db_built_utc": "2026-11-02T22:22:33.791460+00:00",
+    "production_ready": false,
+    "problems": [],
+    "notice": "Simulation only. Baseline counts are historical and do not imply future counts must remain fixed.",
+    "input_sha256_verification": "PASS"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tested_utc": "2026-11-02",
+  "test_type": "Stage 3 already verified cleaned CSV -> isolated Stage 2 builder -> Stage 4 read-only gate",
+  "status": "PASS",
+  "reference_clean_rows_total": 293428,
+  "sqlite_integrity": "ok",
+  "foreign_key_violations": 0,
+  "review_queue_rows": 199,
+  "alerts_sent": 0,
+  "tableau_refresh": false,
+  "data_source": "verified_outputs from Stage 3, not a fresh end-to-end ETL invocation",
+  "notes": [
+    "Separate complete ETL-to-DB runner provided but not validated as one uninterrupted run in this environment",
+    "Stage 3 pipeline was independently run successfully by user on Mac (11.95s)"
+  ]
+}
